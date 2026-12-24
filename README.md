@@ -2,11 +2,24 @@
 
 A quantitative market intelligence platform combining Long Short-Term Memory (LSTM) deep learning models with classical technical analysis indicators for trend forecasting and market visualization.
 
+## Quantitative Analysis Pipeline
+
+```mermaid
+flowchart LR
+    A["Historical OHLCV Market Data"] --> B["Cleaning, Scaling & Windowing"]
+    B --> C["LSTM Neural Network Model"]
+    B --> D["Technical Indicators Engine (RSI, SMA, EMA, MACD)"]
+    C --> E["Price Trend Forecast"]
+    D --> F["Momentum & Volatility Signals"]
+    E --> G["Quantitative Intelligence Dashboard"]
+    F --> G
+```
+
 ## Key Capabilities
 
-- **Deep Learning Forecasting:** LSTM neural network modeling for sequential price-trend analysis.
-- **Technical Indicator Suite:** Integrated computation and overlay of **RSI**, **SMA**, **EMA**, and **MACD**.
-- **Market Analytics Dashboard:** Interactive visualization of trading volume, volatility patterns, and indicator signals.
+- **Deep Learning Forecasting:** Sequence-aware LSTM modeling for short- and medium-horizon market trend analysis.
+- **Technical Indicator Suite:** Integrated computation and chart overlays for **RSI**, **SMA**, **EMA**, and **MACD**.
+- **Volume & Volatility Analytics:** Interactive visualization of trading volume spikes, moving-average crossovers, and volatility bands.
 
 ## Tech Stack
 
